@@ -1,1 +1,1 @@
-# openhands-trial
+OpenHands trial repo.
